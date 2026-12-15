@@ -1,0 +1,8 @@
+if verifica uma condicao
+else executa quando a condicao do if é falsa
+
+
+if ta sendo usado para se o contador for igual 
+a 1, use o singular "vez"
+
+e se for diferente de 1, use o plural "vezes"
