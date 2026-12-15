@@ -1,2 +1,0 @@
-Agora o comando !ola além de enviar uma mensagem
-também usa o nome do jogador nessa mensagem
