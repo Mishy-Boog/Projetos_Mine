@@ -1,0 +1,5 @@
+Quando o usuario envia o comando !ola
+o sistema responde com uma mensagem pré definida
+
+
+PS.: corrigido o erro de nao conseguir enviar outras mensagens
