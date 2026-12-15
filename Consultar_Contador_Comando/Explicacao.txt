@@ -1,0 +1,2 @@
+agora com o comando "!contador" é possivel
+ver quantas vezes foi utilizado o comando "!ola"
