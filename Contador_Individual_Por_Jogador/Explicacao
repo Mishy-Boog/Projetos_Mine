@@ -1,0 +1,4 @@
+Esse codigo separa o contador pra cada jogador
+antes se varios jogadores usassem o comando !ola
+o contador contava o de todos juntos
+agora conta individualmente por jogador
