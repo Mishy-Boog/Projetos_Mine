@@ -1,0 +1,8 @@
+Quando o jogador digita algo, é enviada uma mensagem personalizada + a mensagem dele
+
+Ex.: jogador manda eai
+    chat responde: oiee pro seu eai
+
+somente o que muda é a parte final com a mensagem do jogador
+
+ps.: a partir desse arquivo estou usando a versao beta da api do mine
