@@ -1,0 +1,21 @@
+cada jogador poderá resetar seu proprio 
+contador de !ola
+
+!ola cumprimenta e aumenta a contagem
+!contador consulta a contagem
+!resetarcontador zera a conatgem individual
+
+
+
+
+event.cancel = true  cancela a mensagem original pra 
+executar o comando sem aparecer a mensagem no chat
+
+event.sender.name identifica o jogador
+
+"contador_" + nome cria o identificador
+
+setDynamicProperty() salva o 0
+
+sendMessage() envia uma mensagem confirmando
+o reset
