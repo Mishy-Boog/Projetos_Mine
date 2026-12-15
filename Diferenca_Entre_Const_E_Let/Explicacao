@@ -1,2 +1,9 @@
 let permite reatribuir valor
 const nao permite reatribuir valor
+
+
+no codigo o const é usado pra pegar
+o nome do jogador
+
+enquanto o let é usado pra contrabilizar 
+quantas vezes o jogador usou esse comando
