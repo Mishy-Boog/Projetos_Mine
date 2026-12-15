@@ -1,0 +1,15 @@
+Nos arquivos antigos o contador só permanecia enquanto 
+estivesse no mundo, se entrasse novamente zerava
+
+agora eles são permanentes
+
+
+world.setDynamicProperties  salva informaçoes
+world.getDynamicProperties  recupera informaçoes
+
+?? define um valor padrao quando nao existe valor salvo
+
+identificador separa os dados de cada jogador
+
+const guarda o identificador 
+let permite atualizar a contagem
