@@ -1,0 +1,30 @@
+{
+    "format_version": 2,
+    "header": {
+        "name": "Meu primeiro Add-On",
+        "description": "Primeiro projeto mine bedrock",
+        "uuid":
+        "30df3ff2-db78-40bc-9126-5f25cc0881a0",
+        "version": [1, 0, 0],
+        "min_engine_version": [1, 21, 0]
+
+    },
+    "modules": [
+        {
+            "type": "script",
+            "language": "javascript",
+            "uuid":"5dbb8141-d48e-424c-bd37-0b63831338bb",
+            "version":[1, 0, 0],
+            "entry": "scripts/main.js"
+        }
+    ],
+    "dependencies": [
+        {"module_name":"@minecraft/server",
+            "version": "2.13.0-beta"
+        },
+        {
+            "uuid": "3a52022c-fbb6-40b6-bc1f-b78ccd76f5b8",
+            "version": [1, 0, 0]
+        }
+    ]
+}

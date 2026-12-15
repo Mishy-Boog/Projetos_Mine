@@ -1,0 +1,36 @@
+{
+    "format_version": 2,
+    "header": {
+        "name": "Meu primeiro Add-On RP",
+        "description": "Recursos do meu primeiro projeto mine bedrock",
+        "uuid":"3a52022c-fbb6-40b6-bc1f-b78ccd76f5b8",
+        "version": [1, 0, 0],
+        "min_engine_version": [1, 21, 0]
+    },
+
+    "modules": [
+        {
+            "type": "resources",
+            "uuid":"e964fc12-b606-4960-92f8-375f67f0dc62",
+            "version": [1, 0, 0]
+        }
+    ]
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
