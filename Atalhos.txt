@@ -1,0 +1,16 @@
+gerador de uuid
+node -e "console.log(require('crypto').randomUUID()); console.log(require('crypto').randomUUID())"
+
+
+muda a cor (§)
+§a verde claro
+§b azul claro
+§c vermelho
+§d amarelo
+§e dourado
+§f branco
+
+
+testar se as uuids tao batendo
+node -e "const m=require('./manifest.json'); 
+console.log(m.header.uuid, m.modules[0].uuid)"
